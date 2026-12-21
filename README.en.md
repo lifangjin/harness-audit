@@ -18,14 +18,12 @@ You need a host that supports Agent Skills (`SKILL.md`) and Git. For example, in
 
 ```bash
 mkdir -p ~/.claude/skills
-git clone https://github.com/lifangjin/harness-audit.git ~/.claude/skills/my-harness-audit
+git clone https://github.com/lifangjin/harness-audit.git ~/.claude/skills/harness-audit
 ```
-
-> The skill's `name` in `SKILL.md` is `my-harness-audit`, which differs from the repository name `harness-audit`. If your host validates directory names against the skill name, name the directory `my-harness-audit`.
 
 For other hosts, place the repository in the skills directory they load. Common locations:
 
-| Host | Typical install location (name the directory `my-harness-audit`) |
+| Host | Typical install location (name the directory `harness-audit`) |
 | --- | --- |
 | Claude Code | `~/.claude/skills/` (personal) or `.claude/skills/` (project) |
 | opencode | `~/.config/opencode/skills/` (global) or `.opencode/skills/` (project) |
@@ -34,7 +32,7 @@ For other hosts, place the repository in the skills directory they load. Common 
 Locations may vary by host version; check your host's documentation. To update:
 
 ```bash
-git -C ~/.claude/skills/my-harness-audit pull
+git -C ~/.claude/skills/harness-audit pull
 ```
 
 ## Usage
@@ -47,7 +45,7 @@ Once installed, just ask in natural language—no commands to memorize:
 - "Trim .claude/CLAUDE.md—give me a report first, don't edit anything."
 - "We upgraded our model. Re-audit the project rules and tell me what might be removable."
 
-On hosts that support explicit skill invocation, mention `my-harness-audit` by name. Naming the target model, your everyday tasks, or specific files will make the audit more relevant.
+On hosts that support explicit skill invocation, mention `harness-audit` by name. Naming the target model, your everyday tasks, or specific files will make the audit more relevant.
 
 ## Audit scope
 

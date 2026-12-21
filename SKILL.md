@@ -1,5 +1,5 @@
 ---
-name: my-harness-audit
+name: harness-audit
 description: |
   审计当前 Agent Harness 的指令面，检查 AGENTS.md、CLAUDE.md、项目规则和 Skill 说明是否对当前模型存在过度约束、重复、冲突、失效或过时规则。当用户要求体检 AGENTS.md 或 CLAUDE.md、审查 Harness 提示词、判断某条规则该不该删、精简规则文件或做 harness audit 时使用。不用于普通代码审查；默认只读，不直接改规则文件。
 ---

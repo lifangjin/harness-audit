@@ -18,14 +18,12 @@ Agent 规则文件里，常常混着两类东西：一类是模型短板的补�
 
 ```bash
 mkdir -p ~/.claude/skills
-git clone https://github.com/lifangjin/harness-audit.git ~/.claude/skills/my-harness-audit
+git clone https://github.com/lifangjin/harness-audit.git ~/.claude/skills/harness-audit
 ```
-
-> 技能在 `SKILL.md` 里的名字是 `my-harness-audit`，与仓库名 `harness-audit` 不同。如果宿主会校验目录名，请把目录命名为 `my-harness-audit`。
 
 其他宿主把仓库放进它约定加载的 skills 目录即可，例如：
 
-| 宿主 | 常见安装位置（目录名用 `my-harness-audit`） |
+| 宿主 | 常见安装位置（目录名用 `harness-audit`） |
 | --- | --- |
 | Claude Code | `~/.claude/skills/`（个人）或 `.claude/skills/`（项目） |
 | opencode | `~/.config/opencode/skills/`（全局）或 `.opencode/skills/`（项目） |
@@ -34,7 +32,7 @@ git clone https://github.com/lifangjin/harness-audit.git ~/.claude/skills/my-har
 目录可能随宿主版本变化，具体以宿主文档为准。更新时：
 
 ```bash
-git -C ~/.claude/skills/my-harness-audit pull
+git -C ~/.claude/skills/harness-audit pull
 ```
 
 ## 使用
@@ -47,7 +45,7 @@ git -C ~/.claude/skills/my-harness-audit pull
 - 「精简一下 .claude/CLAUDE.md，先给报告，不要改」
 - 「模型升级了，帮我重新审一遍项目规则，看看哪些可以删」
 
-在支持显式调用技能的宿主里，点名 `my-harness-audit` 即可。提问时给出目标模型、常用任务或具体文件，结论会更有针对性。
+在支持显式调用技能的宿主里，点名 `harness-audit` 即可。提问时给出目标模型、常用任务或具体文件，结论会更有针对性。
 
 ## 审计范围
 
